@@ -18,7 +18,12 @@ MonoBehaviour:
   icon: {fileID: 0}
   hidden: 0
   reaction: {fileID: 11400000, guid: 1aa2377ba80624b5790ad3d9dc15929a, type: 2}
-  overrides: []
+  overrides:
+  - duration
+  - maxSpeedMultiplier
+  - gripMultiplier
+  - attachedVfxPrefab
+  - screenOverlay
   duration: 3
   durationFromAnimation: 0
   refreshOnReapply: 1
@@ -66,7 +71,7 @@ MonoBehaviour:
   attachMount: 3
   opacity: 1
   useCharacterAnimation: 1
-  characterAnimation: 19
+  characterAnimation: 18
   applySound: {fileID: 0}
   expiringSound: {fileID: 0}
   expiringSoundLead: 3
