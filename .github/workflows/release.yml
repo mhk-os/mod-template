@@ -1,0 +1,26 @@
+name: Release
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      force:
+        description: Build even when nothing changed since the last release
+        type: boolean
+        default: false
+
+jobs:
+  release:
+    uses: mhk-os/mhk-os/.github/workflows/mod-release.yml@main
+    if: ${{ !github.event.repository.is_template }}
+    permissions:
+      contents: write
+      actions: write
+    with:
+      force: ${{ inputs.force || false }}
+    secrets:
+      UNITY_LICENSE: ${{ secrets.UNITY_LICENSE }}
+      UNITY_EMAIL: ${{ secrets.UNITY_EMAIL }}
+      UNITY_PASSWORD: ${{ secrets.UNITY_PASSWORD }}
+      UNITY_SERIAL: ${{ secrets.UNITY_SERIAL }}
