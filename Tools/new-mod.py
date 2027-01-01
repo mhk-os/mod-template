@@ -3,7 +3,7 @@
 
     python3 Tools/new-mod.py <packid> "<Title>" [<package name>] [--empty]
 
-Renames the embedded package Packages/org.mhkose.mod.example (folder and package name), the pack id 'example' in
+Renames the embedded package Packages/org.mhos.mod.example (folder and package name), the pack id 'example' in
 every id, file and asset name, and the title 'Example Mod'. Every .meta file under the package gets a new GUID and
 every reference inside the package is rewritten to it, so two mods made from the template never share a GUID (both
 can then be open in one project, e.g. the game project). A mod has no version number: each build stamps the commit of
@@ -19,7 +19,7 @@ import shutil
 import sys
 import uuid
 
-TEMPLATE_PACKAGE = "org.mhkose.mod.example"
+TEMPLATE_PACKAGE = "org.mhos.mod.example"
 TEMPLATE_PACK_ID = "example"
 TEMPLATE_TITLE = "Example Mod"
 TEMPLATE_ASSET_NAME = "Example"
@@ -41,7 +41,7 @@ def parse_args():
     p = argparse.ArgumentParser(description="Turn the mod template into a new mod.")
     p.add_argument("pack_id", help="pack id, lowercase letters, digits and _ (prefix of every content id)")
     p.add_argument("title", help="title shown in the game's Mods screen")
-    p.add_argument("package", nargs="?", help="package name (default org.mhkose.mod.<packid>)")
+    p.add_argument("package", nargs="?", help="package name (default org.mhos.mod.<packid>)")
     p.add_argument("--empty", action="store_true", help="remove the sample content, keep an empty pack")
     return p.parse_args()
 
@@ -54,7 +54,7 @@ def asset_name(title):
 def core_pack_ids(project):
     """Pack ids of the game, its core and the base mods, from the SDK's core index and reference packages next to this project."""
     manifest = json.load(open(os.path.join(project, "Packages", "manifest.json")))
-    sdk = manifest["dependencies"].get("org.mhkose.sdk", "")
+    sdk = manifest["dependencies"].get("org.mhos.sdk", "")
     if not sdk.startswith("file:"):
         return set()
     root = os.path.normpath(os.path.join(project, "Packages", sdk[5:]))
@@ -153,7 +153,7 @@ def project_settings(project):
 
 def main():
     args = parse_args()
-    args.package = args.package or f"org.mhkose.mod.{args.pack_id}"
+    args.package = args.package or f"org.mhos.mod.{args.pack_id}"
     project = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
     check(args, project)
     name = asset_name(args.title)

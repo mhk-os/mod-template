@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: MHK.Runtime::MHK.Modding.ContentPack
   packId: example
   title: Example Mod
-  author: MHK:OSE
+  author: MH-OS
   version: 
   description: 'Sample content of the mod template: a goo mine, a driver on a core kart and a small oval.'
   loadOrder: 100

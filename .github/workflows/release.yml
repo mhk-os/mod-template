@@ -12,7 +12,7 @@ on:
 
 jobs:
   release:
-    uses: mhk-os/mhk-os/.github/workflows/mod-release.yml@main
+    uses: moorhuhn-os/mh-os/.github/workflows/mod-release.yml@main
     if: ${{ !github.event.repository.is_template }}
     permissions:
       contents: write

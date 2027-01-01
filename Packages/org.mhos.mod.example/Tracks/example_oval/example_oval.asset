@@ -19,7 +19,7 @@ MonoBehaviour:
   hidden: 0
   scene:
     asset: {fileID: 102900000, guid: 0803aa920efd14fc7bf9c0c9a4320fdd, type: 3}
-    path: Packages/org.mhkose.mod.example/Tracks/example_oval/example_oval.unity
+    path: Packages/org.mhos.mod.example/Tracks/example_oval/example_oval.unity
   layout: 0
   defaultLaps: 2
   music: {fileID: 0}
