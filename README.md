@@ -1,10 +1,10 @@
 <h1 align="center">Mod template</h1>
 
 <p align="center">
-  The starting point for mods for <a href="https://github.com/mhk-os/mhk-os">Moorhuhn Kart: Open Source</a>, with an example driver, powerup and track.
+  The starting point for mods for <a href="https://github.com/moorhuhn-os/mh-os">Moorhuhn: Open Source</a>, with an example driver, powerup and track.
 </p>
 
-Follow [Your first mod](https://mhk-os.github.io/mhk-os/mods/first-mod/setup.html) to use it.
+Follow [Your first mod](https://moorhuhn-os.github.io/mh-os/mods/first-mod/setup.html) to use it.
 
 ## License
 

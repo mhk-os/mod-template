@@ -180,4 +180,4 @@ Packages/packages-lock.json linguist-generated
 *.pdf                   lfs
 
 # GitHub template repositories cannot hold LFS objects, so the tiny sample images of the template stay in git
-Packages/org.mhkose.mod.example/**/*.png -filter binary
+Packages/org.mhos.mod.example/**/*.png -filter binary

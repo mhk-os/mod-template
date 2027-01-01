@@ -141,14 +141,14 @@
         "com.unity.modules.jsonserialize": "1.0.0"
       }
     },
-    "org.mhkose.mod.example": {
-      "version": "file:org.mhkose.mod.example",
+    "org.mhos.mod.example": {
+      "version": "file:org.mhos.mod.example",
       "depth": 0,
       "source": "embedded",
       "dependencies": {}
     },
-    "org.mhkose.sdk": {
-      "version": "file:../../mhk-os/Packages/org.mhkose.sdk",
+    "org.mhos.sdk": {
+      "version": "file:../../mh-os/Packages/org.mhos.sdk",
       "depth": 0,
       "source": "local",
       "dependencies": {
@@ -158,32 +158,32 @@
         "com.unity.modules.unitywebrequestaudio": "1.0.0"
       }
     },
-    "org.mhkose.sdk.corerefs": {
-      "version": "file:../../mhk-os/Packages/org.mhkose.sdk/CoreRefs~/org.mhkose.sdk.corerefs",
+    "org.mhos.sdk.corerefs": {
+      "version": "file:../../mh-os/Packages/org.mhos.sdk/CoreRefs~/org.mhos.sdk.corerefs",
       "depth": 0,
       "source": "local",
       "dependencies": {}
     },
-    "org.mhkose.sdk.refs.mhk2": {
-      "version": "file:../../mhk-os/Packages/org.mhkose.sdk/CoreRefs~/org.mhkose.sdk.refs.mhk2",
+    "org.mhos.sdk.refs.mhk2": {
+      "version": "file:../../mh-os/Packages/org.mhos.sdk/CoreRefs~/org.mhos.sdk.refs.mhk2",
       "depth": 0,
       "source": "local",
       "dependencies": {}
     },
-    "org.mhkose.sdk.refs.mhk3": {
-      "version": "file:../../mhk-os/Packages/org.mhkose.sdk/CoreRefs~/org.mhkose.sdk.refs.mhk3",
+    "org.mhos.sdk.refs.mhk3": {
+      "version": "file:../../mh-os/Packages/org.mhos.sdk/CoreRefs~/org.mhos.sdk.refs.mhk3",
       "depth": 0,
       "source": "local",
       "dependencies": {}
     },
-    "org.mhkose.sdk.refs.mhke": {
-      "version": "file:../../mhk-os/Packages/org.mhkose.sdk/CoreRefs~/org.mhkose.sdk.refs.mhke",
+    "org.mhos.sdk.refs.mhke": {
+      "version": "file:../../mh-os/Packages/org.mhos.sdk/CoreRefs~/org.mhos.sdk.refs.mhke",
       "depth": 0,
       "source": "local",
       "dependencies": {}
     },
-    "org.mhkose.sdk.refs.mhkt": {
-      "version": "file:../../mhk-os/Packages/org.mhkose.sdk/CoreRefs~/org.mhkose.sdk.refs.mhkt",
+    "org.mhos.sdk.refs.mhkt": {
+      "version": "file:../../mh-os/Packages/org.mhos.sdk/CoreRefs~/org.mhos.sdk.refs.mhkt",
       "depth": 0,
       "source": "local",
       "dependencies": {}
